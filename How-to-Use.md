@@ -1,0 +1,48 @@
+# How to use SimpleCSS
+## Background Colors
+`<div class="background-(color)">`
+
+***
+
+## Text Colors
+`<div class="text-(color)">`
+
+***
+
+## Fonts
+`<div class="font-(font)">`
+
+***
+
+## Notes
+`<div class="note-(color)">`
+
+***
+
+## Cards
+`<div class="card-(color)">`
+
+***
+
+## Borders
+### Solid
+`<div class="solid-(color)">`
+
+### Dotted
+`<div class="dotted-(color)">`
+
+### Dashed
+`<div class="dashed-(color)">`
+
+***
+
+## Horizontal Navigation Bars
+### Regular
+`<div class="hnav-(color)">`
+
+### Sticky
+`<div class="hnavs-(color)">`
+
+***
+
+## Pill Buttons
