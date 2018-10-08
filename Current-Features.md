@@ -1,0 +1,10 @@
+# Current SimpleCSS Features
+* Background Color (with two images)
+* Text Color
+* Fonts (Source Code Pro, Audiowide, Indie Flower, Seville)
+* Notes
+* Cards
+* Borders (Solid, Dotted, Dashed)
+* Horizontal Navigation Bars (Normal and Sticky)
+* Pill Buttons
+* Hover Colors
