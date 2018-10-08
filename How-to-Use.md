@@ -46,3 +46,9 @@
 ***
 
 ## Pill Buttons
+`<button class="pillbtn-(color)">`
+
+***
+
+## Hover Colors
+`<button class="hover-(color)">`
