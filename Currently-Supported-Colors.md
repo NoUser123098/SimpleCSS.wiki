@@ -15,11 +15,11 @@
 * Magenta
 * Violet
 * Purple
-* Medium Purple
+* Medium Purple (MedPurple in the code)
 * Green
 * Lime
 * Spring Green
-* Medium Spring Green
+* Medium Spring Green (MedSpringGreen in the code)
 * Gray
 * Light Gray
 * Dim Gray
