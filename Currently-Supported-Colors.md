@@ -1,5 +1,9 @@
 # Colors supported by SimpleCSS
+* Blue 1 (#3333ff)
+* Blue 2 (#1a1aff)
 * Blue
+* Blue 3 (#0000e6)
+* Blue 4 (#0000cc)
 * Dodger Blue
 * Dark Blue
 * Aqua
