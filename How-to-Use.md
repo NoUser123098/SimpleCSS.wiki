@@ -1,6 +1,6 @@
 # How to use SimpleCSS
 ## Background Colors
-`<div class="background-(color)">`
+`<div class="background-(color/image)">`
 
 ***
 
@@ -52,3 +52,15 @@
 
 ## Hover Colors
 `<button class="hover-(color)">`
+
+***
+
+## Styled Underlines
+### Solid
+`<p class="u-solid-(color)">`
+
+### Dotted
+`<p class="u-dotted-(color)">`
+
+### Dashed
+`<p class="u-dashed-(color)">`
