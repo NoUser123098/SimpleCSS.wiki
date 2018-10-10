@@ -64,3 +64,15 @@
 
 ### Dashed
 `<p class="u-dashed-(color)">`
+
+***
+
+## Styled Overlines
+### Solid
+`<p class="o-solid-(color)">`
+
+### Dotted
+`<p class="o-dotted-(color)">`
+
+### Dashed
+`<p class="o-dashed-(color)">`
