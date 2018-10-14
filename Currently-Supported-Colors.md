@@ -4,7 +4,11 @@
 * Blue
 * Blue 3 (#0000e6)
 * Blue 4 (#0000cc)
+* Dodger Blue 1 (#3399ff)
+* Dodger Blue 2 (#4da6ff)
 * Dodger Blue
+* Dodger Blue 3 (#1a8cff)
+* Dodger Blue 4 (#0080ff)
 * Dark Blue
 * Aqua
 * Red
@@ -25,7 +29,7 @@
 * Spring Green
 * Medium Spring Green (MedSpringGreen in the code)
 * Gray
-* Light Gray
+* Light Gray (LtGray in the code)
 * Dim Gray
 * Yellow
 * Gold
