@@ -76,3 +76,8 @@
 
 ### Dashed
 `<p class="o-dashed-(color)">`
+
+***
+
+## Speech Bubbles
+`<div id="speech-(color)">`
