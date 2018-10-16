@@ -27,7 +27,7 @@
 * Green
 * Lime
 * Spring Green
-* Medium Spring Green (MedSpringGreen in the code)
+* Medium Spring Green (MedSprGreen in the code)
 * Gray
 * Light Gray (LtGray in the code)
 * Dim Gray
