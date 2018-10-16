@@ -6,7 +6,7 @@
 * Blue 4 (#0000cc)
 * Dodger Blue 1 (#3399ff)
 * Dodger Blue 2 (#4da6ff)
-* Dodger Blue
+* Dodger Blue (DgBlue in the code)
 * Dodger Blue 3 (#1a8cff)
 * Dodger Blue 4 (#0080ff)
 * Dark Blue
