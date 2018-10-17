@@ -11,3 +11,4 @@
 * Styled Underlines (Any Color with Solid, Dotted, or Dashed)
 * Styled Overlines (Any Color with Solid, Dotted, or Dashed)
 * Speech Bubbles (Left Arrow Only)
+* Vertical Navigation Bars (Normal Only)
