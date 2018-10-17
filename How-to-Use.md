@@ -80,4 +80,9 @@
 ***
 
 ## Speech Bubbles
-`<div id="speech-(color)">`
+`<div class="speech-(color)">`
+
+***
+
+## Vertical Navigation Bars
+`<div class="vnav-(color)">`
